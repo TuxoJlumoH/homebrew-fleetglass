@@ -1,9 +1,9 @@
 cask "fleetglass" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.6.0"
-  sha256 arm:   "414143e9801da61e0df4d16b1165d097c23c4ee5b52bb72dd7470428d13cb0e6",
-         intel: "082ab5a728559384c12441148604cf64b477d736500209c1c236d4312a1b62f3"
+  version "0.6.1"
+  sha256 arm:   "b0e0b5a4e4bad5f7bfa8474768e7e886a5ab5c99496633b9957d09400778da67",
+         intel: "2111542bc3af8f9edfa1b04c71992faa2bf81a68228bff6fd04f121fbde5cd32"
 
   url "https://github.com/TuxoJlumoH/fleetglass/releases/download/v#{version}/Fleetglass_#{version}_#{arch}.dmg"
   name "Fleetglass"
